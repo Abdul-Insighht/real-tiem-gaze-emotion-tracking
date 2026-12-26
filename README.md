@@ -1,5 +1,10 @@
 # Real-Time Eye-Gaze & Facial Emotion Tracking
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![MediaPipe](https://img.shields.io/badge/MediaPipe-Iris%20%2B%20FER2013-0097A7)](https://developers.google.com/mediapipe)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Multimodal webcam analytics system combining **MediaPipe 468-landmark iris gaze estimation** with **FER-2013 CNN facial emotion recognition**, live directional bar-chart visualization, and CSV telemetry logging.
 
 ## Key Features
